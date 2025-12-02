@@ -1,0 +1,35 @@
+#include <iostream .H>
+
+template <class T>
+class Maximum {
+    T num1, num2;
+public:
+    Maximum(T a, T b) {
+        num1 = a;
+        num2 = b;
+    }
+
+    T getMax() {
+        return (num1 > num2) ? num1 : num2;
+    }
+};
+
+int main() {
+    Maximum<int> intMax(10, 20);
+    cout << "Maximum of 10 and 20 is: " << intMax.getMax() << endl;
+
+    Maximum<double> doubleMax(15.5, 12.3);
+    cout << "Maximum of 15.5 and 12.3 is: " << doubleMax.getMax() << endl;
+
+    Maximum<char> charMax('A', 'Z');
+    cout << "Maximum of 'A' and 'Z' is: " << charMax.getMax() << endl;
+
+    return 0;
+}
+
+
+OUTPUT:
+
+Maximum of 10 and 20 is: 20
+Maximum of 15.5 and 12.3 is: 15.5
+Maximum of 'A' and 'Z' is: Z
